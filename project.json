@@ -1,0 +1,25 @@
+{
+	"contentrating" : "Everyone",
+	"description" : "Minnesota summer field of grass at sunset",
+	"file" : "scene.json",
+	"general" : 
+	{
+		"properties" : 
+		{
+			"schemecolor" : 
+			{
+				"order" : 0,
+				"text" : "ui_browse_properties_scheme_color",
+				"type" : "color",
+				"value" : "0.57255 0.50196 0.32941"
+			}
+		}
+	},
+	"preview" : "preview.jpg",
+	"ratingsex" : "none",
+	"ratingviolence" : "none",
+	"tags" : [ "Nature" ],
+	"title" : "Summer Field of Grass (edited)",
+	"type" : "scene",
+	"version" : 0
+}

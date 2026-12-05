@@ -1,0 +1,341 @@
+{
+	"camera": {
+		"center": "0.00000 6.40000 -1.00000",
+		"eye": "0.00000 6.40000 0.00000",
+		"up": "0.00000 1.00000 0.00000"
+	},
+	"general": {
+		"ambientcolor": "0.30000 0.30000 0.30000",
+		"bloom": false,
+		"bloomhdrfeather": 0.1,
+		"bloomhdriterations": 8,
+		"bloomhdrscatter": 1.619,
+		"bloomhdrstrength": 2.0,
+		"bloomhdrthreshold": 1.0,
+		"bloomstrength": 2.0,
+		"bloomthreshold": 0.64999998,
+		"bloomtint": "1.00000 1.00000 1.00000",
+		"camerafade": true,
+		"cameraparallax": true,
+		"cameraparallaxamount": 0.5,
+		"cameraparallaxdelay": 0.1,
+		"cameraparallaxmouseinfluence": 0.5,
+		"camerapreview": true,
+		"camerashake": false,
+		"camerashakeamplitude": 0.5,
+		"camerashakeroughness": 1.0,
+		"camerashakespeed": 3.0,
+		"clearcolor": "0.70000 0.70000 0.70000",
+		"clearenabled": true,
+		"farz": 10000.0,
+		"fov": 50.0,
+		"gravitydirection": "0.00000 -1.00000 0.00000",
+		"gravitystrength": 1.0,
+		"hdr": false,
+		"nearz": 0.0099999998,
+		"orthogonalprojection": {
+			"height": 1440,
+			"width": 2560
+		},
+		"perspectiveoverridefov": 90.0,
+		"skylightcolor": "0.30000 0.30000 0.30000",
+		"winddirection": "0.70700 0.70700 0.00000",
+		"windenabled": false,
+		"windstrength": 1.0,
+		"zoom": 1.0
+	},
+	"objects": [
+		{
+			"disablepropagation": false,
+			"effects": [
+				{
+					"file": "effects/foliagesway/effect.json",
+					"id": 45,
+					"name": "",
+					"passes": [
+						{
+							"constantshadervalues": {
+								"phase": 0.50999999,
+								"power": 0.86000001,
+								"ratio": 0.30000001,
+								"scale": 0.050000001,
+								"scrolldirection": 0.0,
+								"speeduv": 2.1,
+								"strength": 0.42
+							},
+							"id": 46,
+							"textures": [
+								null,
+								"masks/fg_pad_bbf9ea40",
+								null
+							]
+						}
+					],
+					"visible": true
+				},
+				{
+					"file": "effects/foliagesway/effect.json",
+					"id": 66,
+					"name": "",
+					"passes": [
+						{
+							"constantshadervalues": {
+								"phase": 0.5,
+								"power": 1.0,
+								"ratio": 0.30000001,
+								"scale": 0.050000001,
+								"scrolldirection": 0,
+								"speeduv": 2.35,
+								"strength": 0.48
+							},
+							"id": 67,
+							"textures": [
+								null,
+								"masks/fg_pad_31df72d1",
+								null
+							]
+						}
+					],
+					"visible": true
+				},
+				{
+					"file": "effects/foliagesway/effect.json",
+					"id": 92,
+					"name": "",
+					"passes": [
+						{
+							"constantshadervalues": {
+								"phase": 0.64999998,
+								"power": 2,
+								"ratio": 0.30000001,
+								"scale": 0.050000001,
+								"scrolldirection": 0.0,
+								"speeduv": 1.575,
+								"strength": 0.492
+							},
+							"id": 93,
+							"textures": [
+								null,
+								"masks/fg_pad_ad7a0c76",
+								null
+							]
+						}
+					],
+					"visible": true
+				},
+				{
+					"file": "effects/godrays/effect.json",
+					"id": 119,
+					"name": "",
+					"passes": [
+						{
+							"constantshadervalues": {
+								"noiseamount": 0.70999998,
+								"noisescale": 10,
+								"noisesmoothness": 0.5,
+								"noisespeed": 0.050000001,
+								"raythreshold": 0.83999997
+							},
+							"id": 120
+						},
+						{
+							"combos": {
+								"CASTER": 1,
+								"SAMPLES": 1
+							},
+							"constantshadervalues": {
+								"color": "0.8941176470588236 0.7333333333333333 0.5019607843137255",
+								"direction": 0.94341224,
+								"rayintensity": 0.98000002,
+								"raylength": 1
+							},
+							"id": 122
+						},
+						{
+							"combos": {
+								"KERNEL": 0
+							},
+							"constantshadervalues": {
+								"blurscale": "2 2"
+							},
+							"id": 123
+						},
+						{
+							"combos": {
+								"KERNEL": 0,
+								"VERTICAL": 1
+							},
+							"constantshadervalues": {
+								"blurscale": "2 2"
+							},
+							"id": 124
+						},
+						{
+							"combos": {
+								"BLENDMODE": 31
+							},
+							"id": 125
+						}
+					],
+					"visible": true
+				}
+			],
+			"id": 16,
+			"image": "models/IMG_2104_bgpad.json",
+			"locktransforms": true,
+			"name": "IMG_2104",
+			"origin": "1280.00000 720.00000 0.00000",
+			"parallaxDepth": "0.03000 0.03000",
+			"size": "3043.04000 1872.64000"
+		},
+		{
+			"disablepropagation": false,
+			"id": 210,
+			"image": "models/cupcake.json",
+			"name": "cupcake",
+			"origin": "1555.72085 398.78103 0.00000",
+			"parallaxDepth": "0.08000 0.08000",
+			"size": "509.96000 425.31500",
+			"effects": [
+				{
+					"file": "effects/foliagesway/effect.json",
+					"id": 240,
+					"name": "pigtail left swing",
+					"passes": [
+						{
+							"constantshadervalues": {
+								"phase": 0.0,
+								"power": 1.0,
+								"ratio": 5.0,
+								"scale": 0.05,
+								"scrolldirection": 0.0,
+								"speeduv": 2.8,
+								"strength": 0.95
+							},
+							"id": 241,
+							"textures": [
+								null,
+								"masks/cupcake_pigtail_l",
+								null
+							]
+						}
+					],
+					"visible": true
+				},
+				{
+					"file": "effects/foliagesway/effect.json",
+					"id": 242,
+					"name": "pigtail right swing",
+					"passes": [
+						{
+							"constantshadervalues": {
+								"phase": 0.0,
+								"power": 1.0,
+								"ratio": 5.0,
+								"scale": 0.05,
+								"scrolldirection": 0.0,
+								"speeduv": 2.4,
+								"strength": 0.95
+							},
+							"id": 243,
+							"textures": [
+								null,
+								"masks/cupcake_pigtail_r",
+								null
+							]
+						}
+					],
+					"visible": true
+				}
+			]
+		},
+		{
+			"disablepropagation": false,
+			"effects": [
+				{
+					"file": "effects/foliagesway/effect.json",
+					"id": 201,
+					"name": "",
+					"passes": [
+						{
+							"constantshadervalues": {
+								"phase": 0.50999999,
+								"power": 0.86000001,
+								"ratio": 0.30000001,
+								"scale": 0.050000001,
+								"scrolldirection": 0.0,
+								"speeduv": 2.1,
+								"strength": 0.42
+							},
+							"id": 202,
+							"textures": [
+								null,
+								"masks/fg_pad_bbf9ea40",
+								null
+							]
+						}
+					],
+					"visible": true
+				},
+				{
+					"file": "effects/foliagesway/effect.json",
+					"id": 203,
+					"name": "",
+					"passes": [
+						{
+							"constantshadervalues": {
+								"phase": 0.5,
+								"power": 1.0,
+								"ratio": 0.30000001,
+								"scale": 0.050000001,
+								"scrolldirection": 0,
+								"speeduv": 2.35,
+								"strength": 0.48
+							},
+							"id": 204,
+							"textures": [
+								null,
+								"masks/fg_pad_31df72d1",
+								null
+							]
+						}
+					],
+					"visible": true
+				},
+				{
+					"file": "effects/foliagesway/effect.json",
+					"id": 205,
+					"name": "",
+					"passes": [
+						{
+							"constantshadervalues": {
+								"phase": 0.64999998,
+								"power": 2,
+								"ratio": 0.30000001,
+								"scale": 0.050000001,
+								"scrolldirection": 0.0,
+								"speeduv": 1.575,
+								"strength": 0.492
+							},
+							"id": 206,
+							"textures": [
+								null,
+								"masks/fg_pad_ad7a0c76",
+								null
+							]
+						}
+					],
+					"visible": true
+				}
+			],
+			"id": 200,
+			"image": "models/foreground_pad.json",
+			"locktransforms": true,
+			"name": "foreground (near grass)",
+			"origin": "1280.00000 720.00000 0.00000",
+			"parallaxDepth": "0.15000 0.10000",
+			"size": "3043.04000 1872.64000"
+		}
+	],
+	"version": 5
+}
